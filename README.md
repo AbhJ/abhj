@@ -41,5 +41,5 @@ Off-screen: the [gym, motorcycle rides, and travel whenever work lets me](https:
   <a href="https://www.linkedin.com/in/abhj"><img src="https://img.shields.io/badge/LinkedIn-282c34?style=flat-square&logo=linkedin&logoColor=white" /></a>
   <a href="https://x.com/abjkgp"><img src="https://img.shields.io/badge/X-282c34?style=flat-square&logo=x&logoColor=white" /></a>
   <a href="https://www.youtube.com/channel/UC48s7RmRZUXT1fpVULeUAOw"><img src="https://img.shields.io/badge/YouTube-282c34?style=flat-square&logo=youtube&logoColor=white" /></a>
-  <a href="https://www.instagram.com/abjkgp"><img src="https://img.shields.io/badge/Instagram-282c34?style=flat-square&logo=instagram&logoColor=white" /></a>
+  <a href="https://www.instagram.com/abj.obj"><img src="https://img.shields.io/badge/Instagram-282c34?style=flat-square&logo=instagram&logoColor=white" /></a>
 </p>
